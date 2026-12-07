@@ -11,3 +11,7 @@ vendor/
 *.swp
 .DS_Store
 Thumbs.db
+
+# qualinaut: local state and secrets
+.qlt/
+.env
